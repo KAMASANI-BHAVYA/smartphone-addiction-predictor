@@ -1,0 +1,20 @@
+{
+  "feature_names": [
+    "screen_time",
+    "social_media_usage",
+    "gaming_hours",
+    "productivity_app_usage",
+    "sleep_duration",
+    "notifications",
+    "phone_pickups",
+    "age_group_encoded"
+  ],
+  "best_model": "RandomForest",
+  "rf_accuracy": 1.0,
+  "lr_accuracy": 1.0,
+  "classes": [
+    "High",
+    "Low",
+    "Moderate"
+  ]
+}
